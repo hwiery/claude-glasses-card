@@ -1,0 +1,7 @@
+{
+  "lifetime": "cut",
+  "pages": [
+    "pages/ask/index"
+  ],
+  "permissions": ["INTERNET"]
+}
